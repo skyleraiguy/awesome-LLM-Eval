@@ -520,6 +520,7 @@ Axioms**](https://doi.org/10.18653/v1/2021.emnlp-main.598),<br> by *Pei Zhou, Ra
 | [Dify](https://github.com/langgenius/dify)              | ![](https://img.shields.io/github/stars/langgenius/dify.svg?style=social) | 开源框架旨在使开发人员（甚至非开发人员）能够快速构建基于大型语言模型的有用应用程序，确保它们具有可视性、可操作性和可改进性。 |
 | [Dstack](https://github.com/dstackai/dstack)            | ![](https://img.shields.io/github/stars/dstackai/dstack.svg?style=social) | 在任何云（AWS、GCP、Azure、Lambda等）中进行经济高效的LLM开发。 |
 | [Embedchain](https://github.com/embedchain/embedchain)  | ![](https://img.shields.io/github/stars/embedchain/embedchain.svg?style=social) | 用于在数据集上创建类似ChatGPT的机器人的框架。                |
+| [Future AGI](https://github.com/future-agi/future-agi) | ![](https://img.shields.io/github/stars/future-agi/future-agi.svg?style=social) | 开源平台，用于模拟、评估、追踪、设置护栏和优化 LLM 与 AI 代理应用。 |
 | [GPTCache](https://github.com/zilliztech/GPTCache)      | ![](https://img.shields.io/github/stars/zilliztech/GPTCache.svg?style=social) | 创建语义缓存以存储LLM查询的响应。                            |
 | [Haystack](https://github.com/deepset-ai/haystack)      | ![](https://img.shields.io/github/stars/deepset-ai/haystack.svg?style=social) | 快速构建带有LLM代理、语义搜索、问答等功能的应用程序。        |
 | [langchain](https://github.com/hwchase17/langchain)     | ![](https://img.shields.io/github/stars/hwchase17/langchain.svg?style=social) | 通过可组合性构建LLM应用程序。                                |
