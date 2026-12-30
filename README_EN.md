@@ -42,6 +42,7 @@ Awesome-LLM-Eval: a curated list of tools, datasets/benchmark, demos, learderboa
 | PandaLM: ReProducible and Automated Language Model Assessment | WeOpenML | https://github.com/WeOpenML/PandaLM ||
 | FlagEval | Tsinghua University | https://github.com/FlagOpen/FlagEval ||
 | AlpacaEval | tatsu-lab | https://github.com/tatsu-lab/alpaca_eval ||
+| NeoMundi Agentic Metrology: compare provider-reported token counts step by step across two n8n workflow runs | NeoMundi | [GitHub](https://github.com/neomundi-io/n8n-nodes-neomundi) |  |
 
 
 ## Datasets / Benchmark
